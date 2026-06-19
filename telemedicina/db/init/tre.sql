@@ -1,0 +1,7 @@
+
+ CREATE USER developper IDENTIFIED BY parola_aleasă;
+GRANT CONNECT, RESOURCE TO developper;
+GRANT CREATE TRIGGER TO developper;
+ALTER USER developper QUOTA UNLIMITED ON USERS;
+GRANT CREATE VIEW TO developper;
+GRANT CREATE JOB TO developper;
